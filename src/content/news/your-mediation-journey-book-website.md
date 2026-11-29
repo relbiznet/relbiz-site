@@ -1,14 +1,14 @@
 ---
 title: 'Your Mediation Journey: new website for the book and workbook by Dr. Emmy Irobi'
 date: 2026-11-17
-showDate: true
+showDate: false
 category: Network news
 tag: News · Mediation
 summary: A practical guide to mediation written for the people who sit at the table, not for mediators, plus a companion workbook with 30 exercises. Both paperbacks are now presented on their own website.
 image: /images/mediation-journey-website.webp
 imageAlt: 'Covers of the book “Your Mediation Journey: How People Grow Through Conflict” and its Companion Workbook by Emmy Irobi, Ph.D.'
 video: ''
-featured: true
+featured: false
 note: ''
 button:
   label: Visit the book website
