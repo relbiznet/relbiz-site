@@ -7,6 +7,29 @@
 /news/126-marketing-services-for-arfican-business  /news/marketing-services-for-african-business/  301
 /news/83-calendly-at-your-service  /news/calendly-automate-scheduling/  301
 /countries/125-angola               /countries/angola/  301
+
+# Old country pages of the classifieds board ("/belarus,1l") → country pages
+/belarus,1l                         /countries/belarus/   301
+/romania,10l                        /countries/romania/   301
+/senegal,17l                        /countries/senegal/   301
+/rwanda,18l                         /countries/rwanda/    301
+/burundi,20l                        /countries/burundi/   301
+/cameroon,21l                       /countries/cameroon/  301
+/offers/minsk,5l                    /countries/belarus/   301
+/classifieds-search/valletta,6l     /countries/malta/     301
+
+# Old classifieds board (offers, ads, categories) → its successor, the Proposal distribution service
+/offers                             /services/proposal-distribution/  301
+/offers/*                           /services/proposal-distribution/  301
+/classifieds-search                 /services/proposal-distribution/  301
+/classifieds-search/*               /services/proposal-distribution/  301
+/category-list                      /services/proposal-distribution/  301
+/all                                /services/proposal-distribution/  301
+/ad/*                               /services/proposal-distribution/  301
+/transport-and-logistics,6          /services/proposal-distribution/  301
+/construction,9                     /services/proposal-distribution/  301
+/login-form                         /                     301
+
 /index.php                          /           301
 /index.php/*                        /           301
 /component/*                        /           301
