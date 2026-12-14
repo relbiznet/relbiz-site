@@ -11,6 +11,8 @@ points:
   - "Warm introductions and first meetings"
 price: "Price on request"
 formType: general
+image: /uploads/business-matchmaking-partners-meeting.jpg
+imageAlt: "Business partners talking in front of an office building"
 facts:
   - label: "Who we find"
     value: "Buyers · Suppliers · Distributors · Representatives · Investors"
