@@ -4,7 +4,7 @@ category: "Marketing"
 icon: marketing
 badge: ""
 order: 11
-summary: "Marketing strategy, Google Ads, Facebook and Instagram campaigns and chatbots that bring customers in your target market — from any country to any country."
+summary: "Strategy, Google Ads, Facebook and Instagram campaigns and chatbots in almost 40 languages — from any country to any market."
 points:
   - "A strategy for your target market"
   - "Google, Facebook and Instagram ads"
@@ -18,15 +18,15 @@ facts:
     value: "Google Ads · Facebook · Instagram · Chatbots"
   - label: "Where"
     value: "Any route — from any country to any market"
-  - label: "Team languages"
-    value: "English · Polish · Russian · Belarusian"
+  - label: "Campaign languages"
+    value: "Almost 40 languages, with a partner team of 200+ translators"
   - label: "Price"
     value: "On request — individual quote"
 included:
   - title: "Market strategy"
     text: "Who your buyers are, what they compare you with and which channels reach them."
   - title: "Localised ads"
-    text: "Messages and visuals adapted to the language and culture of your target market."
+    text: "Messages and visuals adapted to the language and culture of your target market — in almost 40 languages."
   - title: "Google Ads"
     text: "Search and display campaigns for people who are already looking for what you sell."
   - title: "Facebook and Instagram"
@@ -49,6 +49,8 @@ why:
     text: "From Africa to the Middle East, from Asia to the Americas — wherever your buyers are."
   - title: "Marketing plus a network"
     text: "Ads bring leads. Our partner associations help turn them into distributors and partners."
+  - title: "Ads in your buyers' language"
+    text: "Our translation partner has more than 200 translators and works with almost 40 languages, from Arabic to Portuguese."
   - title: "Numbers you can see"
     text: "Cost per lead and results reported clearly, so you know what each euro brings."
   - title: "Built on a European programme"
@@ -63,6 +65,6 @@ Buyers in Dubai, Houston or São Paulo don't care that your product sells well a
 
 We build marketing for the market you want to win, not the one you are in. And it doesn't have to be Europe. A food producer in Africa selling to the Middle East, a manufacturer in the Philippines targeting the USA or Brazil, a European brand entering Africa — any route, from any country to any country.
 
-We start with a strategy for that market, then launch and run Google Ads, Facebook and Instagram campaigns and set up chatbots that answer customers in their language around the clock. You see what each campaign costs and what it brings, and we keep improving what works.
+We start with a strategy for that market, then launch and run Google Ads, Facebook and Instagram campaigns and set up chatbots that answer customers in their language around the clock. Language is never the limit: our translation partner has more than 200 translators and works with almost 40 languages. You see what each campaign costs and what it brings, and we keep improving what works.
 
 Need partners on the ground as well? See [business matchmaking](/services/business-matchmaking/) and [market-entry support](/services/market-entry-support/).
